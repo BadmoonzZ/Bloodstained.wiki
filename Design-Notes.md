@@ -1,0 +1,19 @@
+Design notes
+
+Logic:
+Zangetsuto cannot be placed in Den of Behemoths, or Ice tomb.*
+Silver Bromide cannot be placed on the Bridge of Evil, or the Sorcery lab.*
+An early enemy is guaranteed to have one of six movement shards.  The six shards are: Dimension Shift, Reflector Ray, High Jump, Double Jump, Craftwork, and Invert.  The early enemies are: Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Bloodbringer, and Vepar.
+Carpenter key in the two Carpenter chests.
+Logic is not perfect.  There still remains an approximate chance of 0.25% that the seeds that will not be completeable.
+
+Static shards:
+Craftwork always has Shortcut
+Glutton Train always has Hammer Knuckle
+Shortcut globes/candles always have shortcut
+Silver Knight globes/candles always have Silver Knight
+Deep Sinker globe/candle always has Deep Sinker
+
+Every enemy has a unique shard with the exception of Morte.  This includes enemes that previously had duplicate shards such as Puppy and Rocky, Moco Weed and Giant Moco Weed, etc...
+
+*Other exceptions are present.
