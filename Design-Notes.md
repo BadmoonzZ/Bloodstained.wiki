@@ -1,4 +1,5 @@
 Design notes
+A goal of the Enhanced randomizer is to emulate the original randomizer mode in the existing game.  The Enhanced randomizer offers additional tweaks an options to help vary gameplay.  However at it's core the primary usage is to shuffle all chests, shuffle all enemy drop tables, shuffle all enemy shards, shuffle the saves and warps, provide a randomized shop, provide randomized quests, provide a randomized crafter.  Amongst all of this is some basic logic to ensure the vast majority of the game can still be accessed.
 
 Logic:
 * Zangetsuto cannot be placed in Den of Behemoths, or Ice tomb.*
