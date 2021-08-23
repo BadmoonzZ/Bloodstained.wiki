@@ -4,7 +4,9 @@ A goal of the Enhanced Randomizer is to emulate the original randomizer mode in 
 ## Logic:
 * Zangetsuto cannot be placed in Den of Behemoths, or Ice tomb.*
 * Silver Bromide cannot be placed on the Bridge of Evil, or the Sorcery lab.*
-* An early enemy is guaranteed to have one of six movement shards.  The six shards are: Dimension Shift, Reflector Ray, High Jump, Double Jump, Craftwork, and Invert.  The early enemies are: Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Bloodbringer, and Vepar.
+* An early enemy is guaranteed to have one of six movement shards.
+**The six shards are:** Dimension Shift, Reflector Ray, High Jump, Double Jump, Craftwork, and Invert.
+**The early enemies are:** Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Bloodbringer, and Vepar.
 * Carpenter key in the two Carpenter chests.
 * Logic is not perfect.  There still remains an approximate chance of 0.25% that the seeds that will not be completeable.
 
