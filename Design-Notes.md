@@ -1,7 +1,7 @@
-Design notes
+## Design notes
 A goal of the Enhanced randomizer is to emulate the original randomizer mode in the existing game.  The Enhanced randomizer offers additional tweaks an options to help vary gameplay.  However at it's core the primary usage is to shuffle all chests, shuffle all enemy drop tables, shuffle all enemy shards, shuffle the saves and warps, provide a randomized shop, provide randomized quests, provide a randomized crafter.  Amongst all of this is some basic logic to ensure the vast majority of the game can still be accessed.
 
-Logic:
+## Logic:
 * Zangetsuto cannot be placed in Den of Behemoths, or Ice tomb.*
 * Silver Bromide cannot be placed on the Bridge of Evil, or the Sorcery lab.*
 * An early enemy is guaranteed to have one of six movement shards.  The six shards are: Dimension Shift, Reflector Ray, High Jump, Double Jump, Craftwork, and Invert.  The early enemies are: Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Bloodbringer, and Vepar.
