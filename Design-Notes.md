@@ -1,5 +1,5 @@
 ## Design notes
-A goal of the Enhanced Randomizer is to emulate the original randomizer mode in Bloodstained Ritual of the Night.  The Enhanced Randomizer offers additional tweaks an options to help vary gameplay.  However at its core the primary usage is to shuffle all chests, shuffle all enemy drop tables, shuffle all enemy shards, shuffle the saves and warps, provide a randomized shop, provide randomized quests, provide a randomized crafter.  Amongst all of this is some basic logic to ensure the vast majority of the game can still be accessed.
+A goal of the Enhanced Randomizer is to emulate the original randomizer mode in Bloodstained Ritual of the Night.  The Enhanced Randomizer offers additional tweaks and options to help vary gameplay.  However, the primary usage is to shuffle all chests, shuffle all enemy drop tables, shuffle all enemy shards, shuffle the saves and warps, provide a randomized shop, provide randomized quests, provide a randomized crafter.  In addition, there is some basic logic to ensure the vast majority of the game can still be accessed.
 
 ## Logic:
 * Zangetsuto, Silver Bromide, and the Carpenter Key cannot be placed:
