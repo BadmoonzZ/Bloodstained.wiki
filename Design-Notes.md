@@ -36,3 +36,10 @@ The shop randomly selects from all of the available items with the exception tha
 * The crafter will always have the excess shards that were not placed on enemies as well as a few duplicates for a total of 12 craftable shards.
 * Obtaining recipe books will unlock additional random crafts of the same amount that the book would normally unlock.
 * Cooking is unchanged.
+
+## Save / Warps
+By default, the saves and warps are shuffled similar to the base randomizer with one exception that the save/warp before Alfred is always a warp.  This helps prevent a softlock scenario.
+
+## Quests
+* Lindsay's Murder's dead quest has randomized enemy targets and quantities.  The rewards are randomized.
+* Abigail and Susie's quests inputs are unchanged.  The rewards are randomized.
