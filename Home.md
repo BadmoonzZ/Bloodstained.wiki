@@ -7,4 +7,4 @@ Design notes:
 https://github.com/BadmoonzZ/Bloodstained/wiki/Design-Notes
 
 Known issues:
-xxx
+https://github.com/BadmoonzZ/Bloodstained/wiki/Known-issues
