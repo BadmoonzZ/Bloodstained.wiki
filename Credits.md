@@ -2,6 +2,7 @@
 *  BadmoonZ
 
 **Data and game analysis:**
+* Alucard2004
 * AsmadiGames 
 
 **Corrections:**
