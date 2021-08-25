@@ -19,6 +19,7 @@ Static shards:
 
 Every enemy has a unique shard with the exception of Morte.  This includes enemes that previously had duplicate shards such as Puppy and Rocky, Moco Weed and Giant Moco Weed, etc...
 
+Chest types are shuffled regardless of their contents.  This means that a blue chests that respawn can contain items that normally appear only once in the game.
 
 ##Shop
 The shop randomly selects from all of the available items with the exception that Zangetusto will not be available.  For items that normally do not have a price, a random price is assigned between the range of 20000 and 56000.
