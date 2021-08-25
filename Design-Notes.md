@@ -2,8 +2,8 @@
 A goal of the Enhanced Randomizer is to emulate the original randomizer mode in Bloodstained Ritual of the Night.  The Enhanced Randomizer offers additional tweaks an options to help vary gameplay.  However at its core the primary usage is to shuffle all chests, shuffle all enemy drop tables, shuffle all enemy shards, shuffle the saves and warps, provide a randomized shop, provide randomized quests, provide a randomized crafter.  Amongst all of this is some basic logic to ensure the vast majority of the game can still be accessed.
 
 ## Logic:
-* Zangetsuto cannot be placed in Den of Behemoths, or Ice tomb.*
-* Silver Bromide cannot be placed on the Bridge of Evil, or the Sorcery lab.*
+* Zangetsuto, Silver Bromide, and the Carpenter Key cannot be placed behind Craftwork, in the Den of Behemoths, in the Icy Tomb, under the dshift bridge in Oriental, under the dshift bridge in Tower or the highjump chest above Valac, in the gebel's glasses chest that requires all shards, in the two carpenter chests.
+* Silver Bromide cannot be placed in the above mentioned chests.  In addition, Silver Bromide cannot be found on the Bridge of Evil, or the Underground Sorcery Lab.
 * An early enemy is guaranteed to have one of six movement shards.
 **The six shards are:** Dimension Shift, Reflector Ray, High Jump, Double Jump, Craftwork, and Invert.
 **The early enemies are:** Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Bloodbringer, and Vepar.
