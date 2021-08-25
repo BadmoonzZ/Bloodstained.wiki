@@ -28,7 +28,7 @@ Each chest that exists in the normal game exists somewhere in the enhanced rando
 Chest types are shuffled regardless of their contents.  This means that a blue chests that respawn can contain items that normally appear only once in the game.
 
 ## Shop
-The shop randomly selects from all of the available items with the excluding Zangetusto.  For items that normally do not have a price, a random price is assigned between the range of 20000 and 56000.
+The shop randomly selects from all of the available items excluding Zangetusto.  For items that normally do not have a price, a random price is assigned between the range of 20000 and 56000.
 
 ## Crafter
 * The crafter will contain random items with random ingredients.  There is no logic to check if it is possible to craft everything.
