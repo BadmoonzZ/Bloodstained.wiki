@@ -1,7 +1,7 @@
 Welcome to the Bloodstained Enhanced Randomizer wiki!
 
 Installation and Setup:
-xxx
+https://github.com/BadmoonzZ/Bloodstained/wiki/Download-and-Setup
 
 Design notes:
 https://github.com/BadmoonzZ/Bloodstained/wiki/Design-Notes
