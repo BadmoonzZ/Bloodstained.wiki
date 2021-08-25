@@ -37,11 +37,11 @@ Chest types are shuffled regardless of their contents.  This means that a blue c
 The shop randomly selects from all of the available items excluding Zangetusto.  For items that normally do not have a price, a random price is assigned between the range of 20000 and 56000.
 
 ## Crafter
-* The crafter will contain random items with random ingredients.  There is no logic to check if it is possible to craft everything.
+* The crafter will contain random items with random ingredients of quantities 1-4.  There is no logic to check if it is possible to craft everything.
 * Zangetsuto is never an input or an output.
-* One crafting recipe is always the bat components.  (specify)
-* All other recipes have a chance to require 1-4 random items.  (summarize formula)
-* Alkahest costs are randomized between 1 and 18. (double check this)
+* One crafting recipe is always be made using 1 Bat Feather plus 1 Melted Bone.  It will have an Alkahest cost of 1.
+* All other recipes have a chance to require 1-4 random items.  (20% chance to require 1 item, 40% for 2 items, 20% for 3 items, and 20% for 4 items.
+* Alkahest costs are randomized between 1 and 18.
 * The crafter will always have the excess shards that were not placed on enemies as well as a few duplicates for a total of 12 craftable shards.
 * Obtaining recipe books will unlock additional random crafts of the same amount that the book would normally unlock.
 * Cooking is unchanged.
