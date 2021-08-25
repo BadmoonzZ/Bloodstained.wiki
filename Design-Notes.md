@@ -29,6 +29,10 @@ The shop randomly selects from all of the available items with the exception tha
 
 ## Crafter
 * The crafter will contain random items with random ingredients.  There is no logic to check if it is possible to craft everything.
+* Zangetsuto is never an input or an output.
+* One crafting recipe is always the bat components.  (specify)
+* All other recipes have a chance to require 1-4 random items.  (summarize formula)
+* Alkahest costs are randomized between 1 and 18. (double check this)
 * The crafter will always have the excess shards that were not placed on enemies as well as a few duplicates for a total of 12 craftable shards.
-* Obtaining the recipe books will unlock additional random crafts of the same amount.
+* Obtaining recipe books will unlock additional random crafts of the same amount that the book would normally unlock.
 * Cooking is unchanged.
