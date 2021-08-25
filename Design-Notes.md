@@ -19,8 +19,11 @@ Static shards:
 
 Every enemy has a unique shard with the exception of Morte.  This includes enemes that previously had duplicate shards such as Puppy and Rocky, Moco Weed and Giant Moco Weed, etc...
 
-[Chest]
+## Enemy Drop Tables
+* Enemy drop tables are shuffled, but not each individual drop.  For example, the enemy that drops a shovel will also be the enemy the drops the shovel armor.
+* The drop rates are unchanged.
 
+## Chests
 Each chest that exists in the normal game exists somewhere in the enhanced randomizer.
 Chest types are shuffled regardless of their contents.  This means that a blue chests that respawn can contain items that normally appear only once in the game.
 
