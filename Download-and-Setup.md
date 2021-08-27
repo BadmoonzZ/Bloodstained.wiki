@@ -1,6 +1,7 @@
-The latest version can be found on the main page: https://github.com/BadmoonzZ/Bloodstained/tree/main/software%20history
-
 The recommended version is 1.0.  https://github.com/BadmoonzZ/Bloodstained/blob/main/software%20history/BRotN_Randomizer_1.0.7z
+
+The latest version, betas, and history can be found in the software history directory: https://github.com/BadmoonzZ/Bloodstained/tree/main/software%20history
+
 
 ## How to play
 1. Copy the .pak file into your ~mods directory.  You may need to create this directory.  It should be located at: \Bloodstained Ritual of the Night\BloodstainedRotN\Content\Paks\\~mods
