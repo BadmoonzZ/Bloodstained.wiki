@@ -13,7 +13,7 @@ A goal of the Enhanced Randomizer is to emulate the original randomizer mode in 
 * Silver Bromide cannot be placed in the above mentioned chests.  In addition, Silver Bromide cannot be placed in the Bridge of Evil, or the Underground Sorcery Lab.
 * An early enemy is guaranteed to have one of six movement shards.
   * **The six shards are:** Dimension Shift, Reflector Ray, High Jump, Double Jump, Craftwork, and Invert.
-  * **The early enemies are:** Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Bloodbringer, and Vepar.
+  * **The early enemies are:** Seema, Aello, Cannon Morte, Dullahammer, Bone Morte, Ghost, Bat, Giant Rat, Dullahammer Head, Forneus, Gierumund, Blood Grinder Knight, Sabnock, Mocoweed, Barbatos, Plume Parma, Toad, Killer Barber, Demon, Poltergeist, Ordog, Cyhyreath, Nyabon, Gargoyle, Bloodbringer, and Vepar.
 * Logic is not perfect.  There still remains an approximate chance of 0.25% that the seeds that will not be completeable.
 
 Static shards:
@@ -23,7 +23,7 @@ Static shards:
 * Silver Knight globes/candles always have Silver Knight
 * Deep Sinker globe/candle always has Deep Sinker
 
-Every enemy has a unique shard with the exception of Morte.  This includes enemes that previously had duplicate shards such as Puppy and Rocky, Moco Weed and Giant Moco Weed, etc...
+Every enemy has a unique shard with the exception of Morte.  This includes enemies that previously had duplicate shards such as Puppy and Rocky, Moco Weed and Giant Moco Weed, etc...
 
 ## Enemy Drop Tables
 * Enemy drop tables are shuffled, but not each individual drop.  For example, the enemy that drops a shovel will also be the enemy the drops the shovel armor.
