@@ -1,6 +1,6 @@
 The recommended version is 1.0.  https://github.com/BadmoonzZ/Bloodstained/blob/main/software%20history/BRotN_Randomizer_1.0.7z
 
-The latest version, betas, and history can be found in the software history directory: https://github.com/BadmoonzZ/Bloodstained/tree/main/software%20history
+Alternate version, betas, and history can be found in the software history directory: https://github.com/BadmoonzZ/Bloodstained/tree/main/software%20history
 
 
 ## How to play
