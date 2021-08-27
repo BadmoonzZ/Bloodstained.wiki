@@ -4,7 +4,7 @@ The recommended version is 1.0.  https://github.com/BadmoonzZ/Bloodstained/blob/
 
 
 ## How to play
-1. Copy the .pak file into your ~mods directory.  You may need to create this directory.  It should be located at: \Bloodstained Ritual of the Night\BloodstainedRotN\Content\Paks\\~mods
+1. Copy the .pak file into your ~mods directory.  You may need to create this directory.  It should be located in your: \Bloodstained Ritual of the Night\BloodstainedRotN\Content\Paks\\~mods
 2. Launch Bloodstained Ritual of the Night
 3. Go to Extra Mode, Randomizer Mode, Begin a new game and enter any name
 4. Choose your difficulty, then chose Use Existing Seed
