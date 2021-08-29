@@ -1,5 +1,7 @@
 Welcome to the Bloodstained Enhanced Randomizer wiki!
 
+The Bloodstained Enhanced Randomizer is a Collection of C# scripts that will change the way the built in Bloodstained Randomizer behaves.
+
 Installation and Setup:
 https://github.com/BadmoonzZ/Bloodstained/wiki/Download-and-Setup
 
