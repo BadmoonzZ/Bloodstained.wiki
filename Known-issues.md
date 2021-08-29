@@ -1,4 +1,4 @@
-* The doors at the Craftwork boss will not open unless you have the Craftwork shard.  Due to this, Craftwork will always have Shortcut and the three chests behind it will not contain Zangetsuto, Silver Bromide, or the Carpenter Key.
+* After defeating the Craftwork boss, the doors will not open unless you have the Craftwork shard.  Entering without the shard will cause you to become trapped in the room.  Due to this, Craftwork will always have Shortcut and the three chests behind it will not contain Zangetsuto, Silver Bromide, or the Carpenter Key.
 
 * On the first kill, sometimes Millionaire's Bane will give its vanilla Jackpot shard instead of the intended random shard.
 
