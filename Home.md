@@ -10,4 +10,4 @@ https://github.com/BadmoonzZ/Bloodstained/wiki/Design-Notes
 
 Known issues:
 https://github.com/BadmoonzZ/Bloodstained/wiki/Known-issues
-* Craftwork doors will not open unless you already have the Craftwork shard.  This will lead to a softlock.
+* After defeating the Craftwork boss, the doors will not open unless you have the Craftwork shard. Entering without the shard will cause you to become trapped in the room.
