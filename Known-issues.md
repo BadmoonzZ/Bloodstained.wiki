@@ -5,3 +5,5 @@
 * In some rare cases the guaranteed accelerator chest will additionally appear in another location.
 
 * A small percentage of seeds may still be incompletable.  Roughly 99.7% of seeds should be able to explore the entire game.
+
+* In game text changes such as hints or seed reference number will only work in English.
